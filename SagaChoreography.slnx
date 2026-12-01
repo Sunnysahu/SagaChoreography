@@ -1,1 +1,14 @@
-<Solution />
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="readme.md" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="Tests/Ordering.Tests/Ordering.Tests.csproj" Id="fffce994-4ee8-4739-aab1-b025ec165197" />
+  </Folder>
+  <Project Path="Contracts/Contracts.csproj" />
+  <Project Path="Inventory/Inventory.csproj" />
+  <Project Path="Ordering/Ordering.csproj" />
+  <Project Path="Payment/Payment.csproj" />
+  <Project Path="Shipping/Shipping.csproj" />
+</Solution>
