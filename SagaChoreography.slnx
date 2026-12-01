@@ -1,9 +1,9 @@
 <Solution>
   <Folder Name="/Database/">
-    <File Path="Inventory.sql" />
-    <File Path="Ordering.sql" />
-    <File Path="Payment.sql" />
-    <File Path="Shipping.sql" />
+    <File Path="Databases/Inventory.sql" />
+    <File Path="Databases/Ordering.sql" />
+    <File Path="Databases/Payment.sql" />
+    <File Path="Databases/Shipping.sql" />
   </Folder>
   <Folder Name="/Solution Items/">
     <File Path=".gitignore" />
