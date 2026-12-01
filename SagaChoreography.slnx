@@ -4,7 +4,11 @@
     <File Path="readme.md" />
   </Folder>
   <Folder Name="/Tests/">
+    <Project Path="Tests/Integration.Tests/Integration.Tests.csproj" Id="cd341c9d-9178-46c6-910e-0df2615ce269" />
+    <Project Path="Tests/Inventory.Tests/Inventory.Tests.csproj" Id="82f026fa-8c7b-4342-be37-a0a549c69c59" />
     <Project Path="Tests/Ordering.Tests/Ordering.Tests.csproj" Id="fffce994-4ee8-4739-aab1-b025ec165197" />
+    <Project Path="Tests/Payment.Tests/Payment.Tests.csproj" Id="8ee316bc-1822-458d-9472-76c2bbe7ce4d" />
+    <Project Path="Tests/Shipping.Tests/Shipping.Tests.csproj" Id="9db6f279-46e9-4d29-9655-fd6829069888" />
   </Folder>
   <Project Path="Contracts/Contracts.csproj" />
   <Project Path="Inventory/Inventory.csproj" />
