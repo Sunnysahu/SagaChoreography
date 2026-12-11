@@ -63,4 +63,13 @@ app.UseAuthorization();
 
 app.MapControllers();
 
+app.MapGet("/health", async (PaymentDbContext db, CancellationToken cancellationToken) =>
+{
+    var connected = await db.Database.CanConnectAsync(cancellationToken);
+
+    return connected
+        ? Results.Ok(new { Status = "Healthy", Database = "Connected" })
+        : Results.Problem(title: "Database unavailable", statusCode: StatusCodes.Status503ServiceUnavailable);
+});
+
 app.Run();
